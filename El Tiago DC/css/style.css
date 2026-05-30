@@ -1,0 +1,56 @@
+				body{font-family:Segoe UI,Arial,Helvetica,sans-serif;margin:0;background:#000000;color:#222}
+		header,footer{background:rgb(0, 0, 0); color:rgb(52, 245, 9);padding:1rem;text-align:left}
+		main{max-width:900px;margin:2rem auto;padding:1rem}
+		.card{background:#05e40d;border:3px solid #a8ff12f9;padding:1rem;border-radius:6px}
+
+
+	.contenedor-botones {
+  position:relative;      
+  top: 20px;           
+  left: 50px;          
+  display: flex;       
+  gap: 300px;          
+}
+
+.contenedor-botones a {
+  display: inline-block;       
+  text-decoration: solid;       
+  padding: 20px 25px;
+  border-radius: 50px;         
+  background-color: #00cc07;   
+  color: rgb(0, 0, 0);               
+  font-family: arial;     
+  font-weight: bold;  
+  text-align: center;
+  cursor: pointer;
+}
+main {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 1rem;
+}	
+
+.galeria {
+	margin-top: 80px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 50px;
+  justify-content: center;
+	border: 10px solid #00cc07;
+  padding: 20px;
+}
+
+.redes-sociales{
+	border: 1px solid #00cc07;
+	padding: 20px;
+	margin-top: 200px;
+    display: flex;
+    flex-direction: vertical;
+    align-items: center;
+    gap: 550px;
+}
+
+.redes-sociales img{
+    width: 100px; 
+    cursor: pointer;
+}
