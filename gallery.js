@@ -1,4 +1,3 @@
-
 document.addEventListener("DOMContentLoaded", function () {
 
     const imagenes = document.querySelectorAll(".galeria img");
@@ -12,6 +11,10 @@ document.addEventListener("DOMContentLoaded", function () {
 
         texto.style.display = "none";
 
+        // Guardar las dimensiones originales
+        texto.style.width = getComputedStyle(imagen).width;
+        texto.style.height = getComputedStyle(imagen).height;
+
         imagen.insertAdjacentElement("afterend", texto);
 
         imagen.addEventListener("mouseenter", function () {
@@ -19,9 +22,9 @@ document.addEventListener("DOMContentLoaded", function () {
             texto.style.display = "flex";
         });
 
-        imagen.parentElement.addEventListener("mouseleave", function () {
-            imagen.style.display = "inline";
+        texto.addEventListener("mouseleave", function () {
             texto.style.display = "none";
+            imagen.style.display = "inline";
         });
 
     });
